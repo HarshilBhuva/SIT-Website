@@ -1,0 +1,763 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Ubuntu:wght@700&display=swap');
+
+.body{
+
+    position: relative;
+
+}
+
+.nav
+{
+    position: absolute;
+    width: 46.62px;
+    height: 5.72px;
+    left: 52.38px;
+    top: 33.11px;
+}
+.menu {
+    background: none;
+    border: none;
+     
+    position: relative;
+}
+
+.menu-icon {
+
+    position: absolute;
+    width: 46.62px;
+    height: 5.72px;
+    left: 52.38px;
+    top: 33.11px;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 20px;
+    cursor: pointer;
+}
+.menu-bar {
+    width: 100%;
+    height: 3px;
+    background-color: #ffffff;
+    transition: all 0.3s ease;
+}
+.menu-icon:hover .menu-bar {
+    background-color: #ffffff;
+}
+.menu-icon.open .bar1 {
+    transform: rotate(-45deg) translate(-5px, 5px);
+}
+.menu-icon.open .bar2 {
+    opacity: 0;
+}
+.menu-icon.open .bar3 {
+    transform: rotate(45deg) translate(-5px, -5px);
+}
+
+.LoginBox
+{
+    /* Rectangle 18 */
+
+    position: absolute;
+    width: 306px;
+    height: 62px;
+    left: 807px;
+    top: 715px;
+
+    background: #442500;
+    box-shadow: 0px 10px 7px rgba(0, 0, 0, 0.25);
+    border-radius: 25px;
+
+}
+
+.Login
+{
+    /* LOGIN */
+
+    position: absolute;
+    width: 84px;
+    height: 58px;
+    left: 918px;
+    top: 719px;
+
+    font-family: 'Bebas Neue';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 58px;
+    /* identical to box height */
+
+      /* Rectangle 18 */
+
+    position: absolute;
+    width: 306px;
+    height: 62px;
+    left: 807px;
+    top: 715px;
+
+    background: #442500;
+    box-shadow: 0px 10px 7px rgba(0, 0, 0, 0.25);
+    border-radius: 25px;
+    cursor: pointer;
+    transition: .5s;
+
+    color: #FFFFFF;
+
+
+}
+
+.Login:hover
+{
+    background: #ffffff;
+    color: #442500;
+    border: none;
+}
+
+
+
+.TitleText
+{
+    position: absolute;
+    width: 495px;
+    height: 154px;
+    top: 162px;
+    left: 713px;
+    border: 1px;
+
+    color: #000;
+    font-family: Bebas Neue;
+    font-size: 128px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 153.6px;
+    list-style: none;
+    /* identical to box height */
+
+    text-align: center;
+    filter: drop-shadow(0px 10px 7px rgba(0, 0, 0, 0.25));
+}
+
+.TitleText1
+{
+    position: absolute;
+    width: 474px;
+    height: 141px;
+    top: 277px;
+    left: 723px;
+    border: 1px;
+
+    color: #000;
+    font-family: Bebas Neue;
+    font-size: 128px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 153.6px;
+    list-style: none;
+    /* identical to box height */
+
+    text-align: center;
+    filter: drop-shadow(0px 10px 7px rgba(0, 0, 0, 0.25));
+
+}
+
+.TitleText2
+{
+    position: absolute;
+    width: 506px;
+    height: 154px;
+    top: 392px;
+    left: 707px;
+    border: 1px;
+
+    color: #000;
+    font-family: Bebas Neue;
+    font-size: 128px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 153.6px;
+    list-style: none;
+    /* identical to box height */
+
+    text-align: center;
+    filter: drop-shadow(0px 10px 7px rgba(0, 0, 0, 0.25));
+}
+
+.TitleText3
+{
+    position: absolute;
+    width: 495px;
+    height: 154px;
+    top: 507px;
+    left: 713px;
+    border: 1px;
+
+    color: #000;
+    font-family: Bebas Neue;
+    font-size: 128px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 153.6px;
+    list-style: none;
+    /* identical to box height */
+
+    text-align: center;
+    filter: drop-shadow(0px 10px 7px rgba(0, 0, 0, 0.25));
+}
+
+.TheInsta
+{
+
+    /* THE INSTITUTION */
+
+    position: absolute;
+    width: 481px;
+    height: 115px;
+    left: 718px;
+    top: 1115px;
+
+    font-family: 'Bebas Neue';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 96px;
+    line-height: 115px;
+    list-style: none;
+
+    color: #000000;
+
+    text-shadow: 0px 10px 7px rgba(0, 0, 0, 0.25);
+
+}
+
+.Rectangle17
+{
+    /* Rectangle 17 */
+
+    position: absolute;
+    width: 941px;
+    height: 148px;
+    left: 489px;
+    top: 1230px;
+
+    background: #442500;
+    box-shadow: 0px 10px 7px rgba(0, 0, 0, 0.25);
+    border-radius: 30px;
+
+}
+
+.Abouttext
+{
+    /* Abouttext */
+
+    position: absolute;
+    width: 928px;
+    height: 117px;
+    left: 495px;
+    top: 1244px;
+
+    font-family: 'Ubuntu';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 28px;
+    text-align: center;
+    list-style: none;
+
+    color: #FFFFFF;
+}
+
+.Rectangle6
+{
+    /* Rectangle 6 */
+
+    position: absolute;
+    width: 264.71px;
+    height: 539.06px;
+    left: 850.43px;
+    top: 1300.71px;
+
+    background: #FFFFFF;
+    border-radius: 30px;
+    transform: rotate(-90deg);
+
+}
+
+.Rectangle5
+{
+    /* Rectangle 5 */
+
+    position: absolute;
+    width: 264.71px;
+    height: 539.06px;
+    left: 500px;
+    top: 1630px;
+
+    background: #FFFFFF;
+    border-radius: 30px;
+    transform: rotate(-90deg);
+
+}
+
+.Rectangle3
+{
+    /* Rectangle 3 */
+
+    position: absolute;
+    width: 264.71px;
+    height: 539.06px;
+    left: 1150.94px;
+    top: 1630px;
+
+    background: #FFFFFF;
+    border-radius: 30px;
+    transform: rotate(-90deg);
+
+}
+
+.Machanical-Eng006 
+{
+    /* MachanicalEng-006 */
+
+    position: absolute;
+    width: 491.9px;
+    height: 222.91px;
+    left: 713.01px;
+    top: 1453.43px;
+
+    background: url(MachanicalEng-006.jpg);
+    border-radius: 5px;
+    transform: rotate(90deg);
+}
+
+.Telecom-010
+{
+    /* Telecom-010 */
+
+    position: absolute;
+    width: 491.9px;
+    height: 222.91px;
+    left: 392.58px;
+    top: 1786.73px;
+
+    background: url(Telecom-010.jpg);
+    border-radius: 16px;
+    /*transform: rotate(90deg);*/
+}
+
+.MortorVeh-008 {
+    /* MortorVeh-008 */
+
+    position: absolute;
+    width: 496.19px;
+    height: 222.91px;
+    left: 1032.37px;
+    top: 1786.73px;
+
+    background: url(MortorVeh-008.jpg);
+    border-radius: 16px;
+    /*transform: rotate(90deg);*/
+}
+
+.NSO
+{
+    /* NEW STUDENT ORIENTATION */
+
+    position: absolute;
+    width: 789px;
+    height: 115px;
+    left: 305px;
+    top: 2483px;
+
+    font-family: 'Bebas Neue';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 96px;
+    line-height: 115px;
+    list-style: none;
+
+    color: #000000;
+
+    text-shadow: 0px 10px 7px rgba(0, 0, 0, 0.25);
+}
+
+.Rectangle16
+{
+    /* Rectangle 16 */
+
+    position: absolute;
+    width: 926px;
+    height: 303px;
+    left: 208px;
+    top: 2673px;
+
+    background: #442500;
+    box-shadow: 0px 10px 7px rgba(0, 0, 0, 0.25);
+    border-radius: 30px;
+
+}
+
+.STUDENTTEXT
+{
+    /* STUDENTTEXT */
+
+    position: absolute;
+    width: 879px;
+    height: 262px;
+    left: 231px;
+    top: 2694px;
+
+    font-family: 'Ubuntu';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 28px;
+    text-align: center;
+    list-style: none;
+
+    color: #FFFFFF;
+}
+
+.Rectangle9
+{
+    /* Rectangle 9 */
+
+    position: absolute;
+    width: 610px;
+    height: 573px;
+    left: 1196px;
+    top: 2403px;
+
+    background: #FFFFFF;
+    box-shadow: 0px 10px 7px rgba(0, 0, 0, 0.25);
+    border-radius: 20px;
+}
+
+.Graduate-008
+{
+    /* Graduate-008 1 */
+
+    position: absolute;
+    width: 552px;
+    height: 514px;
+    left: 1225px;
+    top: 2433px;
+
+    background: url(Graduate-008.jpg);
+
+}
+
+.REGISTER 
+{
+    /* REGISTER YOURSELF */
+
+    position: absolute;
+    width: 578px;
+    height: 115px;
+    left: 671px;
+    top: 3505px;
+
+    font-family: 'Bebas Neue';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 96px;
+    line-height: 115px;
+    list-style: none;
+
+    color: #000000;
+
+    text-shadow: 0px 10px 7px rgba(0, 0, 0, 0.25);
+}
+
+.Rectangle11
+{
+    /* Rectangle 11 */
+
+    position: absolute;
+    width: 871px;
+    height: 473px;
+    left: 524px;
+    top: 3654px;
+
+    background: #D9D9D9;
+    box-shadow: 0px 10px 7px rgba(0, 0, 0, 0.25);
+    border-radius: 30px;
+}
+
+.Email
+{
+        /* Email* */
+
+    position: absolute;
+    width: 106px;
+    height: 27px;
+    left: 587px;
+    top: 3684px;
+
+    font-family: 'Ubuntu';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 23px;
+    list-style: none;
+
+    color: #757575;
+
+}
+
+.Rectangle12
+{
+    /* Rectangle 12 */
+
+    position: absolute;
+    width: 745.36px;
+    height: 60.95px;
+    left: 587.17px;
+    top: 3716.45px;
+    
+    font-family: 'Ubuntu';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 23px;
+    list-style: none;
+
+    background: #FFFFFF;
+    border-radius: 30px;
+    border: none;
+    padding-left: 5px;
+
+}
+
+.Password
+{
+    /* Password* */
+
+    position: absolute;
+    width: 101px;
+    height: 25px;
+    left: 587px;
+    top: 3800px;
+
+    font-family: 'Ubuntu';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 23px;
+    list-style: none ;
+
+    color: #757575;
+
+}
+
+.Rectangle13
+{
+    /* Rectangle 13 */
+
+    position: absolute;
+    width: 745.36px;
+    height: 60.95px;
+    left: 587.17px;
+    top: 3830.63px;
+
+    font-family: 'Ubuntu';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 23px;
+    list-style: none;
+
+    color: #757575;
+
+    background: #FFFFFF;
+    border-radius: 30px;
+    border: none;
+    padding-left: 5px;
+}
+
+.Enteryourpassword
+{
+    /* Enter your Password */
+
+    position: absolute;
+    width: 197px;
+    height: 26px;
+    left: 608px;
+    top: 3848px;
+
+    font-family: 'Ubuntu';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 23px;
+    list-style: none;
+
+    color: #000000;
+
+}
+
+.Rememberme
+{
+    /* Remember me */
+
+    position: absolute;
+    width: 138px;
+    height: 26px;
+    left: 605px;
+    top: 3905px;
+
+
+    font-family: 'Ubuntu';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 23px;
+    list-style: none;
+    
+
+    color: #757575;
+
+}
+
+.checkbox
+{
+
+    /* Rectangle 15 */
+
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    left: 587px;
+    top: 3909px;
+
+    border-radius: 300px;
+
+
+
+}
+
+.Login1
+{
+    /* LOGIN */
+
+    position: absolute;
+    width: 71px;
+    height: 45px;
+    left: 924px;
+    top: 3964px;
+
+    font-family: 'Bebas Neue';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 48px;
+    list-style: none;
+    cursor: pointer;
+    transition: .5s;
+    border: no;
+
+    color: #442500;
+
+    /* Rectangle 14 */
+
+    position: absolute;
+    width: 591.24px;
+    height: 84.06px;
+    left: 664.23px;
+    top: 3944.82px;
+
+    background: #FFB800;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.25);
+    border-radius: 30px;
+    border: none;
+
+}
+
+.Login1:hover
+{
+    background: #442500;
+    color: #FFFFFF;
+    border: none;
+}
+
+.NOACCOUNT
+{
+    /* Don’t have an account? */
+
+    position: absolute;
+    width: 226px;
+    height: 22px;
+    left: 587px;
+    top: 4069px;
+
+    font-family: 'Ubuntu';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 23px;
+    list-style: none;
+    text-decoration: none;
+
+    color: #442500;
+
+}
+
+.FYP
+{
+    /* Forgot your Password? */
+
+    position: absolute;
+    width: 217px;
+    height: 22px;
+    left: 1117px;
+    top: 4066px;
+
+    font-family: 'Ubuntu';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 23px;
+    list-style: none;
+
+    color: #442500;
+
+
+}
+
+.sitlogo
+{
+    /* sit logo 1 */
+
+    position: absolute;
+    width: 61px;
+    height: 61px;
+    left: 929px;
+    top: 4208px;
+
+    background: url(sit logo.png);
+
+}
+
+
+
+.bgart
+{
+    position:absolute ;
+    width: 1920px;
+    height: 4320px;
+    border-radius: 0px;
+    margin: 0px;
+    background: url(BG Art.png);
+    
+}
+
+.body
+{
+    position: absolute;
+    background: #FFB800;
+    width: 100%;
+    height: 100%;
+    border: 0px;
+    border-radius: 0px;
+    margin: 0px;
+}
